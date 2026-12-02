@@ -1,0 +1,5 @@
+# Projet de mod Ship of Harkinian (partagé entre les moddeurs : rien de propre à un PC ici)
+nom = "TwilightOfTime"
+# version des données extraites (auto = détectée toute seule ; sinon pal_1-0, ntsc_1-0, pal_gc...)
+version = "auto"
+# Le dossier de SoH et celui des sources sont dans sohmod.local.toml (propre à chaque PC, pas partagé).

@@ -1,0 +1,10 @@
+# Propre à chaque PC
+sohmod.local.toml
+# Fabriqué ou extrait du jeu (chacun le refait avec sa propre ROM)
+original/
+*.o2r
+*.blend1
+.instantanes/
+__pycache__/
+modeles/**/textures/
+lieux/_textures_jeu/
