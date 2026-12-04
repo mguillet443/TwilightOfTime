@@ -1,0 +1,13 @@
+{
+ "nom": "Village de Toal",
+ "ambiance": "exterieur",
+ "modele": "vide",
+ "casier": "sasatest",
+ "heure": null,
+ "musique": null,
+ "routes": {},
+ "pos": [
+  280,
+  60
+ ]
+}

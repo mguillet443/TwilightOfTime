@@ -1,0 +1,391 @@
+{
+ "nom": "Village de Toal",
+ "slug": "village_de_toal",
+ "dossier": "/home/mathis/Documents/TwilightOfTime/lieux/village_de_toal",
+ "presets": [
+  {
+   "nom": "Coffre (rubis bleu)",
+   "id": 10,
+   "params": 22944
+  },
+  {
+   "nom": "Coffre (quart de cœur)",
+   "id": 10,
+   "params": 22465
+  },
+  {
+   "nom": "Grand coffre (grappin)",
+   "id": 10,
+   "params": 258
+  },
+  {
+   "nom": "Herbe",
+   "id": 293,
+   "params": 0
+  },
+  {
+   "nom": "Jarre",
+   "id": 273,
+   "params": 0
+  },
+  {
+   "nom": "Caisse",
+   "id": 272,
+   "params": 0
+  },
+  {
+   "nom": "Pierre",
+   "id": 334,
+   "params": 0
+  },
+  {
+   "nom": "Arbre",
+   "id": 119,
+   "params": 0
+  },
+  {
+   "nom": "Torche allumée",
+   "id": 94,
+   "params": 8192
+  },
+  {
+   "nom": "Cocotte",
+   "id": 25,
+   "params": 0
+  },
+  {
+   "nom": "Papillon",
+   "id": 30,
+   "params": 0
+  },
+  {
+   "nom": "Kokiri",
+   "id": 355,
+   "params": 65280
+  },
+  {
+   "nom": "Panneau",
+   "id": 321,
+   "params": 768
+  },
+  {
+   "nom": "Rubis vert au sol",
+   "id": 21,
+   "params": 0
+  },
+  {
+   "nom": "Cœur au sol",
+   "id": 21,
+   "params": 3
+  },
+  {
+   "nom": "Fée",
+   "id": 24,
+   "params": 2
+  },
+  {
+   "nom": "Skulltula",
+   "id": 149,
+   "params": 0
+  },
+  {
+   "nom": "Mojo Baba",
+   "id": 85,
+   "params": 0
+  },
+  {
+   "nom": "Octorok",
+   "id": 14,
+   "params": 0
+  },
+  {
+   "nom": "Araknon",
+   "id": 27,
+   "params": 65535
+  },
+  {
+   "nom": "Stalenfant",
+   "id": 432,
+   "params": 0
+  },
+  {
+   "nom": "Lézalfos",
+   "id": 37,
+   "params": 65535
+  },
+  {
+   "nom": "Stalfos",
+   "id": 2,
+   "params": 0
+  },
+  {
+   "nom": "Arbre moyen",
+   "id": 119,
+   "params": 1
+  },
+  {
+   "nom": "Petit arbre",
+   "id": 119,
+   "params": 2
+  },
+  {
+   "nom": "Arbre rond",
+   "id": 119,
+   "params": 5
+  },
+  {
+   "nom": "Buisson",
+   "id": 119,
+   "params": 11
+  },
+  {
+   "nom": "Gros buisson",
+   "id": 119,
+   "params": 12
+  },
+  {
+   "nom": "Gros rocher",
+   "id": 334,
+   "params": 1
+  }
+ ],
+ "destinations": [
+  {
+   "nom": "Jeu : Maison de Link (début du jeu)",
+   "type": "jeu",
+   "entree": 187
+  },
+  {
+   "nom": "Jeu : Forêt Kokiri",
+   "type": "jeu",
+   "entree": 238
+  },
+  {
+   "nom": "Jeu : Arbre Mojo (donjon)",
+   "type": "jeu",
+   "entree": 0
+  },
+  {
+   "nom": "Jeu : Arbre Mojo : salle du boss (Gohma)",
+   "type": "jeu",
+   "entree": 1039
+  },
+  {
+   "nom": "Jeu : Bois Perdus",
+   "type": "jeu",
+   "entree": 286
+  },
+  {
+   "nom": "Jeu : Bosquet Sacré",
+   "type": "jeu",
+   "entree": 252
+  },
+  {
+   "nom": "Jeu : Plaine d'Hyrule",
+   "type": "jeu",
+   "entree": 205
+  },
+  {
+   "nom": "Jeu : Ranch Lon Lon",
+   "type": "jeu",
+   "entree": 343
+  },
+  {
+   "nom": "Jeu : Bourg d'Hyrule",
+   "type": "jeu",
+   "entree": 177
+  },
+  {
+   "nom": "Jeu : Temple du Temps",
+   "type": "jeu",
+   "entree": 83
+  },
+  {
+   "nom": "Jeu : Château d'Hyrule (extérieur)",
+   "type": "jeu",
+   "entree": 1274
+  },
+  {
+   "nom": "Jeu : Jardin du château (Zelda)",
+   "type": "jeu",
+   "entree": 1024
+  },
+  {
+   "nom": "Jeu : Village Cocorico",
+   "type": "jeu",
+   "entree": 219
+  },
+  {
+   "nom": "Jeu : Cimetière",
+   "type": "jeu",
+   "entree": 228
+  },
+  {
+   "nom": "Jeu : Chemin du Mont du Péril",
+   "type": "jeu",
+   "entree": 317
+  },
+  {
+   "nom": "Jeu : Village Goron",
+   "type": "jeu",
+   "entree": 333
+  },
+  {
+   "nom": "Jeu : Caverne Dodongo",
+   "type": "jeu",
+   "entree": 4
+  },
+  {
+   "nom": "Jeu : Cratère du Mont du Péril",
+   "type": "jeu",
+   "entree": 327
+  },
+  {
+   "nom": "Jeu : Rivière Zora",
+   "type": "jeu",
+   "entree": 234
+  },
+  {
+   "nom": "Jeu : Domaine Zora",
+   "type": "jeu",
+   "entree": 264
+  },
+  {
+   "nom": "Jeu : Fontaine Zora",
+   "type": "jeu",
+   "entree": 549
+  },
+  {
+   "nom": "Jeu : Ventre de Jabu-Jabu",
+   "type": "jeu",
+   "entree": 40
+  },
+  {
+   "nom": "Jeu : Lac Hylia",
+   "type": "jeu",
+   "entree": 258
+  },
+  {
+   "nom": "Jeu : Vallée Gerudo",
+   "type": "jeu",
+   "entree": 279
+  },
+  {
+   "nom": "Jeu : Forteresse Gerudo",
+   "type": "jeu",
+   "entree": 297
+  },
+  {
+   "nom": "Jeu : Colosse du désert",
+   "type": "jeu",
+   "entree": 291
+  },
+  {
+   "nom": "Jeu : Temple de la Forêt",
+   "type": "jeu",
+   "entree": 361
+  },
+  {
+   "nom": "Jeu : Temple du Feu",
+   "type": "jeu",
+   "entree": 357
+  },
+  {
+   "nom": "Jeu : Temple de l'Eau",
+   "type": "jeu",
+   "entree": 16
+  },
+  {
+   "nom": "Jeu : Temple de l'Ombre",
+   "type": "jeu",
+   "entree": 55
+  },
+  {
+   "nom": "Jeu : Temple de l'Esprit",
+   "type": "jeu",
+   "entree": 130
+  },
+  {
+   "nom": "Jeu : Caverne Polaire",
+   "type": "jeu",
+   "entree": 136
+  },
+  {
+   "nom": "Jeu : Puits",
+   "type": "jeu",
+   "entree": 152
+  },
+  {
+   "nom": "Jeu : Château de Ganon (intérieur)",
+   "type": "jeu",
+   "entree": 1127
+  },
+  {
+   "nom": "Jeu : Tour de Ganon",
+   "type": "jeu",
+   "entree": 1051
+  },
+  {
+   "nom": "Jeu : Combat contre Ganondorf",
+   "type": "jeu",
+   "entree": 1055
+  },
+  {
+   "nom": "Jeu : Combat final contre Ganon",
+   "type": "jeu",
+   "entree": 1303
+  },
+  {
+   "nom": "Jeu : Sanctuaire des Sages",
+   "type": "jeu",
+   "entree": 107
+  },
+  {
+   "nom": "Jeu : Étang de pêche",
+   "type": "jeu",
+   "entree": 1119
+  },
+  {
+   "nom": "Jeu : Foire aux Masques",
+   "type": "jeu",
+   "entree": 1328
+  },
+  {
+   "nom": "Mon lieu : Toal",
+   "type": "lieu",
+   "lieu": "toal",
+   "entree": 0
+  }
+ ],
+ "dossier_textures": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu",
+ "texture_sol": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/spot04_room_0Tex_014B08.png",
+ "textures_paysage": {
+  "herbe": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_herbe.png",
+  "herbe_foret": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_herbe_foret.png",
+  "terre": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_terre.png",
+  "pierre": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_pierre.png",
+  "sable": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_sable.png",
+  "eau": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_eau.png",
+  "bois": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_bois.png",
+  "mur": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_mur.png",
+  "toit": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_toit.png",
+  "glace": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/paysage_glace.png"
+ },
+ "modele": "vide",
+ "types_collision": {
+  "sol": "Sol normal",
+  "herbe": "Herbe",
+  "sable": "Sable",
+  "pierre": "Pierre",
+  "eau": "Eau",
+  "lave": "Lave / dégâts",
+  "vide": "Vide (chute)",
+  "echelle": "Échelle",
+  "echelle_haut": "Haut d'échelle",
+  "escalade": "Mur d'escalade (lianes)",
+  "glace": "Glace",
+  "glissant": "Pente non marchable",
+  "invisible": "Collision invisible",
+  "sans_collision": "Décor sans collision"
+ }
+}

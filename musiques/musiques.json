@@ -1,0 +1,16 @@
+{
+  "instruments": [],
+  "musiques": [
+    {
+      "musique": 30,
+      "fichiers": [
+        "m030_G.wav",
+        "m030_D.wav"
+      ],
+      "boucle": true,
+      "stereo": true,
+      "duree": 66.67,
+      "source": "the-legend-of-zelda-twilight-princess-ost.mp3"
+    }
+  ]
+}
