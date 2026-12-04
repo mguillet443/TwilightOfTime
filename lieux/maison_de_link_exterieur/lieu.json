@@ -1,0 +1,13 @@
+{
+ "nom": "Maison de Link (extérieur)",
+ "ambiance": "exterieur",
+ "modele": "vide",
+ "casier": "testroom",
+ "heure": null,
+ "musique": null,
+ "routes": {},
+ "pos": [
+  280,
+  60
+ ]
+}

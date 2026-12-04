@@ -28,6 +28,7 @@ extern PlayState* gPlayState;
 
 // ---- ces numéros ne sont pas devinés : si SoH change, la compilation s'arrête ici avec un message clair
 static_assert(SCENE_SASATEST < SCENE_ID_MAX, "Le casier SCENE_SASATEST n'existe plus dans cette version de SoH");
+static_assert(SCENE_TESTROOM < SCENE_ID_MAX, "Le casier SCENE_TESTROOM n'existe plus dans cette version de SoH");
 // l'entrée d'aiguillage : 4 entrées de suite (une par « couche » de scène : enfant/adulte, jour/nuit)
 static const int ENTREE_AIGUILLAGE = ENTR_TEST01_0;
 static_assert(ENTR_TEST01_0_3 == ENTR_TEST01_0 + 3, "Le groupe d'entrées d'aiguillage n'a plus 4 entrées de suite");
@@ -51,7 +52,8 @@ struct Route {
 };
 
 static const DefLieu gLieux[] = {
-    { "village_de_toal", "sohmod_village_de_toal", SCENE_SASATEST, 17 },
+    { "maison_de_link_exterieur", "sohmod_maison_de_link_exterieur", SCENE_TESTROOM, -1 },
+    { "village_de_toal", "sohmod_village_de_toal", SCENE_SASATEST, -1 },
 };
 static const int gNbLieux = sizeof(gLieux) / sizeof(gLieux[0]);
 
