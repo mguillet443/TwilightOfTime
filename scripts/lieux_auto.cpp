@@ -51,7 +51,7 @@ struct Route {
 };
 
 static const DefLieu gLieux[] = {
-    { "village_de_toal", "sohmod_village_de_toal", SCENE_SASATEST, -1 },
+    { "village_de_toal", "sohmod_village_de_toal", SCENE_SASATEST, 17 },
 };
 static const int gNbLieux = sizeof(gLieux) / sizeof(gLieux[0]);
 

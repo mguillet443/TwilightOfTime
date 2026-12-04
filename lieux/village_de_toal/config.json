@@ -349,14 +349,20 @@
    "nom": "Jeu : Foire aux Masques",
    "type": "jeu",
    "entree": 1328
-  },
-  {
-   "nom": "Mon lieu : Toal",
-   "type": "lieu",
-   "lieu": "toal",
-   "entree": 0
   }
  ],
+ "acteurs_donjon": {
+  "DOOR_SHUTTER": 46,
+  "EN_BOX": 10,
+  "EN_DEKUBABA": 85,
+  "EN_ITEM00": 21,
+  "ITEM_B_HEART": 95,
+  "OBJ_BOMBIWA": 295,
+  "OBJ_LIFT": 300,
+  "OBJ_OSHIHIKI": 255,
+  "OBJ_SWITCH": 298,
+  "OBJ_SYOKUDAI": 94
+ },
  "dossier_textures": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu",
  "texture_sol": "/home/mathis/Documents/TwilightOfTime/lieux/_textures_jeu/spot04_room_0Tex_014B08.png",
  "textures_paysage": {
