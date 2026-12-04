@@ -349,6 +349,12 @@
    "nom": "Jeu : Foire aux Masques",
    "type": "jeu",
    "entree": 1328
+  },
+  {
+   "nom": "Mon lieu : Maison de Link (extérieur)",
+   "type": "lieu",
+   "lieu": "maison_de_link_exterieur",
+   "entree": 0
   }
  ],
  "acteurs_donjon": {

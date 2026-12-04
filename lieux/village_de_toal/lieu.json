@@ -5,9 +5,15 @@
  "casier": "sasatest",
  "heure": null,
  "musique": null,
- "routes": {},
+ "routes": {
+  "Sortie 1": {
+   "type": "lieu",
+   "lieu": "maison_de_link_exterieur",
+   "entree": 0
+  }
+ },
  "pos": [
-  280,
-  60
+  827,
+  375
  ]
 }

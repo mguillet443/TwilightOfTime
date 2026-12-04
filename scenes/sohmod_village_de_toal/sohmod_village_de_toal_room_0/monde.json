@@ -7,58 +7,10 @@
    "dl": "scenes/shared/spot04_scene/spot04_room_1DL_004218",
    "comp": 6,
    "x": -645,
-   "y": 0,
-   "z": 43,
+   "y": -40,
+   "z": 40,
    "ry": 0,
    "echelle": 0.3,
-   "solide": true
-  },
-  {
-   "id": "d8a968",
-   "nom": "Maison au toit vert (Cocorico)",
-   "dl": "objects/object_spot01_matoya/gKakarikoShootingGalleryDL",
-   "comp": null,
-   "x": -208,
-   "y": 0,
-   "z": -402,
-   "ry": 0,
-   "echelle": 0.08,
-   "solide": true
-  },
-  {
-   "id": "0a2765",
-   "nom": "Maison au toit vert (Cocorico)",
-   "dl": "objects/object_spot01_matoya/gKakarikoShootingGalleryDL",
-   "comp": null,
-   "x": -727,
-   "y": 0,
-   "z": 513,
-   "ry": 0,
-   "echelle": 0.08,
-   "solide": true
-  },
-  {
-   "id": "26f5f6",
-   "nom": "Maison au toit vert (Cocorico)",
-   "dl": "objects/object_spot01_matoya/gKakarikoShootingGalleryDL",
-   "comp": null,
-   "x": 443,
-   "y": 0,
-   "z": -300,
-   "ry": 0,
-   "echelle": 0.08,
-   "solide": true
-  },
-  {
-   "id": "766dbd",
-   "nom": "Maison au toit vert (Cocorico)",
-   "dl": "objects/object_spot01_matoya/gKakarikoShootingGalleryDL",
-   "comp": null,
-   "x": 72,
-   "y": 0,
-   "z": 618,
-   "ry": 0,
-   "echelle": 0.08,
    "solide": true
   }
  ]

@@ -1,0 +1,11 @@
+{
+ "drapeaux": {},
+ "quetes": [],
+ "cinematiques": [
+  {
+   "nom": "test",
+   "lieu": "mod:village_de_toal",
+   "etapes": []
+  }
+ ]
+}
